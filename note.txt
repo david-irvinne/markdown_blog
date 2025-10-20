@@ -1,0 +1,22 @@
+# begin project
+npm init -y
+
+# dependencies
+npm i express mongoose ejs
+npm i --save-dev nodemon
+
+# create markdown and turn it into html
+# slugify allows convert title into url 
+npm i marked slugify
+
+
+# method override buat action=DELETE di form, karena form hanya bisa terima action GET/POST
+npm i method-override
+
+
+# sanitize markdown for html
+npm i dompurify jsdom
+
+
+<%- untuk raw html
+<%= untuk printout value
